@@ -41,14 +41,15 @@ This project has the option to define if the on-board push buttons are used or e
 
 ## 1. Software and Tools<a name="step1"></a>
 ### 1.1 FRDM Automotive Bundle for S32K3
-This example was developed using the FRDM Automotive Bundle for S32K3. To download and install the complete software and tools ecosystem, use the following link: [S32K3 FRDM Automotive Board Installation Package](https://www.nxp.com/app-autopackagemgr/automotive-software-package-manager:AUTO-SW-PACKAGE-MANAGER?currentTab=0&selectedDevices=S32K3&applicationVersionID=156).
+This example was developed using the FRDM Automotive Bundle for S32K3 + S32M27. To download and install the complete software and tools ecosystem, use the following link:
+- [ FRDM Automotive S32K3 + S32M27 Board Installation Package](https://www.nxp.com/app-autopackagemgr/automotive-software-package-manager:AUTO-SW-PACKAGE-MANAGER?currentTab=0&selectedDevices=S32K3&applicationVersionID=203)
 
-### 1.2 Security Real-Time Drivers Crypto 7.0.0 QLP02
-As the application uses cryptography and the Hardware Security Engine (HSE) peripheral, it is necessary to download the Security Real-time drivers Crypto 7.0.0 QLP02 and the S32K344 HSE Standard Firmware to the bundle by following the next steps:
+### 1.2 Security Real-Time Drivers Crypto 7.0.1 P02
+As the application uses cryptography and the Hardware Security Engine (HSE) peripheral, it is necessary to download the Security Real-time drivers Crypto 7.0.1 P02 and the S32K344 HSE Standard Firmware to the bundle by following the next steps:
 
 1. Click on the Software Library tab. [<p align="center"><img src="images/bundleSoftwareLibrary.png" width="500"/></p>](./images/bundleSoftwareLibrary.png)
 2. Select S32K3 checkbox in the Devices tab to filter the results. [<p align="center"><img src="images/bundleDevices.png" width="200"/></p>](./images/bundleDevices.png)
-3. Type **Security Real-Time Drivers Crypto** in the search bar and click in the checkbox to select it. Confirm that the vesion is **7.0.0_QLP02**. [<p align="center"><img src="images/bundleCryptoDrivers.png" width="500"/></p>](./images/bundleCryptoDrivers.png)
+3. Type **Security Real-Time Drivers Crypto** in the search bar and click in the checkbox to select it. Confirm that the vesion is **7.0.1 P02**. [<p align="center"><img src="images/bundleCryptoDrivers.png" width="500"/></p>](./images/bundleCryptoDrivers.png)
 4. Type **S32K344 HSE Standard Firmware** in the search bar and click in the checkbox to select it. Confirm that the version is **RTM 0.2.55.0**. [<p align="center"><img src="images/bundleHSE.png" width="500"/></p>](./images/bundleHSE.png)
 5. Click on Generate Bundle Installer button and confirm that the package contains all the drivers as shown. [<p align="center"><img src="images/bundle.png" width="500"/></p>](./images/bundle.png)
 
@@ -87,6 +88,11 @@ As the application uses cryptography and the Hardware Security Engine (HSE) peri
 
 6. Select the project in this repo (only one project in this repo) then click **Finish**.
 [<p align="center"><img src="images/import_project_7.png" width="600"/></p>](./images/import_project_7.png)
+
+7. After loading the project, there is a message **NXP GCC 10.2 compiler not found**: Right-click on the project and select **Quick Fix** to install the required compiler:
+[<p align="center"><img src="images/S32DS_Qfix.png" width="600"/></p>](./images/S32DS_Qfix.png)
+Alternatively, navigate to **S32DS Extensions and Updates** > **NXP GCC 10.2** > **Install and add the NXP GCC 10.2 compiler**:
+[<p align="center"><img src="images/S32DS_GCC.png" width="600"/></p>](./images/S32DS_GCC.png)
 
 ### 3.2 Connect the Hardware
 Before connecting the display to the board it is necessary to solder 3 SMD pads to enable SPI transmission. The pads correspond to SI, SO and SCK marked in the silkscreen as 11, 12 and 13 respectivelly (yellow circle in the image). To connect the display to the board, follow the next image to make sure the pins in the board marked by red coincide with the pins in the display marked by red. [<p align="center"><img src="images/hardware.png" width="500"/></p>](./images/hardware.png)
@@ -144,3 +150,4 @@ Questions regarding the content/correctness of this example can be entered as Is
 | Version | Description / Update                           | Date                        |
 |:-------:|------------------------------------------------|----------------------------:|
 | 1.0     | Initial release on Application Code Hub        |March 04<sup>th</sup> 2026|
+| 1.1     | Updated to FRDM Automotive S32K3 + S32M27 (RTD 7.0.1)        |August 24<sup>th</sup> 2026|
